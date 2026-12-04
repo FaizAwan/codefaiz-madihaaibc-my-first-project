@@ -1,2 +1,5 @@
-# codefaiz-madihaaibc-my-first-project
-school management system by madihaaibc
+# school management system
+
+Built by **Madiha** with CodeFaiz Studio.
+
+Live: https://codefaiz.smartestdeveloper.tech/madihaaibc/my-first-project/

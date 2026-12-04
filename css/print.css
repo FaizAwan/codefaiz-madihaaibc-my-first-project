@@ -1,0 +1,10 @@
+@media print {
+  .sidebar, .topbar, .toolbar, .btn, .no-print, .toast, .overlay { display: none !important; }
+  .main { margin-left: 0 !important; }
+  .content { padding: 0 !important; }
+  body { background: #fff; font-size: 12px; }
+  .card { box-shadow: none; border: none; padding: 0; }
+  .paper { border: none; padding: 0; }
+  table { page-break-inside: auto; }
+  tr { page-break-inside: avoid; }
+}
